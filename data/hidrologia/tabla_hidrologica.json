@@ -5,8 +5,29 @@
     "caudal": "m3/s",
     "cotas": "m.s.n.m."
   },
-  "generado": "2026-12-01",
+  "generado": "2026-12-04",
   "filas": [
+    {
+      "fecha": "2026-12-04",
+      "Punta Negra": 933.1,
+      "Ullum": 759.07,
+      "Los Caracoles": 1105.04,
+      "Cuesta del Viento": 1525.44
+    },
+    {
+      "fecha": "2026-12-03",
+      "Punta Negra": 932.15,
+      "Ullum": 758.94,
+      "Los Caracoles": 1104.1,
+      "Cuesta del Viento": 1525.26
+    },
+    {
+      "fecha": "2026-12-02",
+      "Punta Negra": 931.3,
+      "Ullum": 758.81,
+      "Los Caracoles": 1103.1,
+      "Cuesta del Viento": 1524.99
+    },
     {
       "fecha": "2026-12-01",
       "Punta Negra": 930.45,
@@ -131,27 +152,6 @@
       "Ullum": 759.17,
       "Los Caracoles": 1088.35,
       "Cuesta del Viento": 1524.64
-    },
-    {
-      "fecha": "2026-11-13",
-      "Punta Negra": 923.45,
-      "Ullum": 759.09,
-      "Los Caracoles": 1087.4,
-      "Cuesta del Viento": 1524.4
-    },
-    {
-      "fecha": "2026-11-12",
-      "Punta Negra": 923.7,
-      "Ullum": 758.98,
-      "Los Caracoles": 1086.38,
-      "Cuesta del Viento": 1523.89
-    },
-    {
-      "fecha": "2026-11-11",
-      "Punta Negra": 923.98,
-      "Ullum": 758.92,
-      "Los Caracoles": 1085.5,
-      "Cuesta del Viento": 1523.79
     }
   ]
 }
