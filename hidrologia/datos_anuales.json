@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04",
+ "generado": "2026-12-09",
  "zona_horaria": "America/Argentina/San_Juan",
  "criterio_completo": ">= 330 días con dato",
  "fuentes": [
@@ -3159,9 +3159,9 @@
  "embalses": {
   "Punta Negra": {
    "unidad": "m.s.n.m.",
-   "registros": 3908,
+   "registros": 3913,
    "desde": "2015-12-23",
-   "hasta": "2026-12-04",
+   "hasta": "2026-12-09",
    "anio_calendario": [
     {
      "anio": 2015,
@@ -3275,11 +3275,11 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 324,
+     "dias_con_dato": 329,
      "completo": false,
-     "media_msnm": 923.86,
-     "max_msnm": 933.1,
-     "fecha_max": "2026-12-04",
+     "media_msnm": 924.04,
+     "max_msnm": 937.6,
+     "fecha_max": "2026-12-09",
      "min_msnm": 920.19,
      "fecha_min": "2026-07-13"
     }
@@ -3410,11 +3410,11 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 149,
+     "dias_con_dato": 154,
      "completo": false,
-     "media_msnm": 923.95,
-     "max_msnm": 933.1,
-     "fecha_max": "2026-12-04",
+     "media_msnm": 924.34,
+     "max_msnm": 937.6,
+     "fecha_max": "2026-12-09",
      "min_msnm": 920.19,
      "fecha_min": "2026-07-13"
     }
@@ -3435,9 +3435,9 @@
   },
   "Ullum": {
    "unidad": "m.s.n.m.",
-   "registros": 4288,
+   "registros": 4293,
    "desde": "2014-12-01",
-   "hasta": "2026-12-04",
+   "hasta": "2026-12-09",
    "anio_calendario": [
     {
      "anio": 2014,
@@ -3561,9 +3561,9 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 324,
+     "dias_con_dato": 329,
      "completo": false,
-     "media_msnm": 756.14,
+     "media_msnm": 756.19,
      "max_msnm": 762.24,
      "fecha_max": "2026-09-07",
      "min_msnm": 751.03,
@@ -3706,9 +3706,9 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 149,
+     "dias_con_dato": 154,
      "completo": false,
-     "media_msnm": 759.57,
+     "media_msnm": 759.58,
      "max_msnm": 762.24,
      "fecha_max": "2026-09-07",
      "min_msnm": 755.67,
@@ -3731,9 +3731,9 @@
   },
   "Los Caracoles": {
    "unidad": "m.s.n.m.",
-   "registros": 4277,
+   "registros": 4282,
    "desde": "2014-12-01",
-   "hasta": "2026-12-04",
+   "hasta": "2026-12-09",
    "anio_calendario": [
     {
      "anio": 2014,
@@ -3857,11 +3857,11 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 322,
+     "dias_con_dato": 327,
      "completo": false,
-     "media_msnm": 1084.79,
-     "max_msnm": 1105.04,
-     "fecha_max": "2026-12-04",
+     "media_msnm": 1085.13,
+     "max_msnm": 1107.95,
+     "fecha_max": "2026-12-09",
      "min_msnm": 1080.54,
      "fecha_min": "2026-10-24"
     }
@@ -4002,11 +4002,11 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 149,
+     "dias_con_dato": 154,
      "completo": false,
-     "media_msnm": 1085.12,
-     "max_msnm": 1105.04,
-     "fecha_max": "2026-12-04",
+     "media_msnm": 1085.83,
+     "max_msnm": 1107.95,
+     "fecha_max": "2026-12-09",
      "min_msnm": 1080.54,
      "fecha_min": "2026-10-24"
     }
@@ -4027,9 +4027,9 @@
   },
   "Cuesta del Viento": {
    "unidad": "m.s.n.m.",
-   "registros": 4083,
+   "registros": 4088,
    "desde": "2014-12-01",
-   "hasta": "2026-12-04",
+   "hasta": "2026-12-09",
    "anio_calendario": [
     {
      "anio": 2014,
@@ -4153,11 +4153,11 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 286,
+     "dias_con_dato": 291,
      "completo": false,
-     "media_msnm": 1522.83,
-     "max_msnm": 1525.44,
-     "fecha_max": "2026-12-04",
+     "media_msnm": 1522.9,
+     "max_msnm": 1526.96,
+     "fecha_max": "2026-12-09",
      "min_msnm": 1520.67,
      "fecha_min": "2026-03-20"
     }
@@ -4298,11 +4298,11 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 136,
+     "dias_con_dato": 141,
      "completo": false,
-     "media_msnm": 1523.74,
-     "max_msnm": 1525.44,
-     "fecha_max": "2026-12-04",
+     "media_msnm": 1523.85,
+     "max_msnm": 1526.96,
+     "fecha_max": "2026-12-09",
      "min_msnm": 1523.23,
      "fecha_min": "2026-07-12"
     }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04",
+ "generado": "2026-12-09",
  "caudal_km101": {
   "fecha": "2026-11-09",
   "m3s": 93.47,
@@ -10,28 +10,28 @@
  },
  "embalses": {
   "Cuesta del Viento": {
-   "fecha": "2026-12-04",
-   "cota_msnm": 1525.44,
-   "volumen_hm3": 139.72,
-   "volumen_disponible_hm3": 101.26
+   "fecha": "2026-12-09",
+   "cota_msnm": 1526.96,
+   "volumen_hm3": 155.78,
+   "volumen_disponible_hm3": 117.32
   },
   "Los Caracoles": {
-   "fecha": "2026-12-04",
-   "cota_msnm": 1105.04,
-   "volumen_hm3": 468.18,
-   "volumen_disponible_hm3": 227.53
+   "fecha": "2026-12-09",
+   "cota_msnm": 1107.95,
+   "volumen_hm3": 503.87,
+   "volumen_disponible_hm3": 263.22
   },
   "Punta Negra": {
-   "fecha": "2026-12-04",
-   "cota_msnm": 933.1,
-   "volumen_hm3": 310.76,
-   "volumen_disponible_hm3": 115.11
+   "fecha": "2026-12-09",
+   "cota_msnm": 937.6,
+   "volumen_hm3": 357.5,
+   "volumen_disponible_hm3": 161.85
   },
   "Ullum": {
-   "fecha": "2026-12-04",
-   "cota_msnm": 759.07,
-   "volumen_hm3": 136.86,
-   "volumen_disponible_hm3": -13.65
+   "fecha": "2026-12-09",
+   "cota_msnm": 760.48,
+   "volumen_hm3": 157.8,
+   "volumen_disponible_hm3": 7.29
   }
  },
  "fuentes": [
