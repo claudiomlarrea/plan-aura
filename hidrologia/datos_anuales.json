@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16",
+ "generado": "2026-12-20",
  "zona_horaria": "America/Argentina/San_Juan",
  "criterio_completo": ">= 330 días con dato",
  "fuentes": [
@@ -3159,9 +3159,9 @@
  "embalses": {
   "Punta Negra": {
    "unidad": "m.s.n.m.",
-   "registros": 3919,
+   "registros": 3923,
    "desde": "2015-12-23",
-   "hasta": "2026-12-16",
+   "hasta": "2026-12-20",
    "anio_calendario": [
     {
      "anio": 2015,
@@ -3275,11 +3275,11 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 335,
+     "dias_con_dato": 339,
      "completo": true,
-     "media_msnm": 924.32,
-     "max_msnm": 940.7,
-     "fecha_max": "2026-12-16",
+     "media_msnm": 924.53,
+     "max_msnm": 942.82,
+     "fecha_max": "2026-12-20",
      "min_msnm": 920.19,
      "fecha_min": "2026-07-13"
     }
@@ -3292,9 +3292,9 @@
     "Z": -0.39,
     "p": 0.6962,
     "significativa_95": false,
-    "pendiente_sen_por_anio": -0.39,
-    "pendiente_sen_por_decada": -3.9,
-    "intercepto": 1711.7,
+    "pendiente_sen_por_anio": -0.3814,
+    "pendiente_sen_por_decada": -3.814,
+    "intercepto": 1694.351,
     "tendencia": "sin tendencia significativa"
    },
    "anio_hidrologico": [
@@ -3410,11 +3410,11 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 160,
+     "dias_con_dato": 164,
      "completo": false,
-     "media_msnm": 924.91,
-     "max_msnm": 940.7,
-     "fecha_max": "2026-12-16",
+     "media_msnm": 925.33,
+     "max_msnm": 942.82,
+     "fecha_max": "2026-12-20",
      "min_msnm": 920.19,
      "fecha_min": "2026-07-13"
     }
@@ -3435,9 +3435,9 @@
   },
   "Ullum": {
    "unidad": "m.s.n.m.",
-   "registros": 4299,
+   "registros": 4303,
    "desde": "2014-12-01",
-   "hasta": "2026-12-16",
+   "hasta": "2026-12-20",
    "anio_calendario": [
     {
      "anio": 2014,
@@ -3561,11 +3561,11 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 335,
+     "dias_con_dato": 339,
      "completo": true,
-     "media_msnm": 756.29,
-     "max_msnm": 762.43,
-     "fecha_max": "2026-12-16",
+     "media_msnm": 756.37,
+     "max_msnm": 762.9,
+     "fecha_max": "2026-12-19",
      "min_msnm": 751.03,
      "fecha_min": "2026-05-04"
     }
@@ -3706,11 +3706,11 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 160,
+     "dias_con_dato": 164,
      "completo": false,
-     "media_msnm": 759.66,
-     "max_msnm": 762.43,
-     "fecha_max": "2026-12-16",
+     "media_msnm": 759.73,
+     "max_msnm": 762.9,
+     "fecha_max": "2026-12-19",
      "min_msnm": 755.67,
      "fecha_min": "2026-07-01"
     }
@@ -3731,9 +3731,9 @@
   },
   "Los Caracoles": {
    "unidad": "m.s.n.m.",
-   "registros": 4288,
+   "registros": 4292,
    "desde": "2014-12-01",
-   "hasta": "2026-12-16",
+   "hasta": "2026-12-20",
    "anio_calendario": [
     {
      "anio": 2014,
@@ -3857,9 +3857,9 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 333,
+     "dias_con_dato": 337,
      "completo": true,
-     "media_msnm": 1085.57,
+     "media_msnm": 1085.84,
      "max_msnm": 1110.3,
      "fecha_max": "2026-12-14",
      "min_msnm": 1080.54,
@@ -3874,9 +3874,9 @@
     "Z": -0.617,
     "p": 0.5371,
     "significativa_95": false,
-    "pendiente_sen_por_anio": -1.6379,
-    "pendiente_sen_por_decada": -16.379,
-    "intercepto": 4387.166,
+    "pendiente_sen_por_anio": -1.6186,
+    "pendiente_sen_por_decada": -16.186,
+    "intercepto": 4348.209,
     "tendencia": "sin tendencia significativa"
    },
    "anio_hidrologico": [
@@ -4002,9 +4002,9 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 160,
+     "dias_con_dato": 164,
      "completo": false,
-     "media_msnm": 1086.73,
+     "media_msnm": 1087.25,
      "max_msnm": 1110.3,
      "fecha_max": "2026-12-14",
      "min_msnm": 1080.54,
@@ -4027,9 +4027,9 @@
   },
   "Cuesta del Viento": {
    "unidad": "m.s.n.m.",
-   "registros": 4094,
+   "registros": 4097,
    "desde": "2014-12-01",
-   "hasta": "2026-12-16",
+   "hasta": "2026-12-19",
    "anio_calendario": [
     {
      "anio": 2014,
@@ -4153,9 +4153,9 @@
     },
     {
      "anio": 2026,
-     "dias_con_dato": 297,
+     "dias_con_dato": 300,
      "completo": false,
-     "media_msnm": 1522.99,
+     "media_msnm": 1523.03,
      "max_msnm": 1527.09,
      "fecha_max": "2026-12-12",
      "min_msnm": 1520.67,
@@ -4298,9 +4298,9 @@
     },
     {
      "anio": "2026-27",
-     "dias_con_dato": 147,
+     "dias_con_dato": 150,
      "completo": false,
-     "media_msnm": 1523.98,
+     "media_msnm": 1524.04,
      "max_msnm": 1527.09,
      "fecha_max": "2026-12-12",
      "min_msnm": 1523.23,
