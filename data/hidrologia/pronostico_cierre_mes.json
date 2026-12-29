@@ -14,19 +14,19 @@
   "acumulado_estimado_hm3": 566.9,
   "dias_medidos": 0,
   "dias_estimados": 27,
-  "proyectado_restante_hm3": 106.4,
+  "proyectado_restante_hm3": 106.5,
   "proyectado_restante_p10_hm3": 67.2,
-  "proyectado_restante_p90_hm3": 134.4,
+  "proyectado_restante_p90_hm3": 134.5,
   "dias_proyectados": 4,
-  "total_mes_hm3": 673.3,
+  "total_mes_hm3": 673.4,
   "total_mes_p10_hm3": 634.1,
-  "total_mes_p90_hm3": 701.3,
+  "total_mes_p90_hm3": 701.4,
   "media_historica_hm3": 305.2,
   "media_historica_anios": 113,
   "media_historica_fuente": "serie",
-  "diferencia_vs_media_hm3": 368.1,
+  "diferencia_vs_media_hm3": 368.2,
   "falta_dias": 4,
-  "falta_volumen_hm3": 106.4,
+  "falta_volumen_hm3": 106.5,
   "parametros": {
     "C": 0.19,
     "C_p10": 0.12,
@@ -268,14 +268,14 @@
     {
       "fecha": "2026-12-31",
       "clase": "proyectado",
-      "q_m3s": 334.73,
-      "volumen_hm3": 28.92,
-      "t_plus_c": 3.48,
+      "q_m3s": 335.84,
+      "volumen_hm3": 29.016,
+      "t_plus_c": 3.49,
       "t_origen": "pronostico",
-      "q_p10_m3s": 211.41,
-      "q_p90_m3s": 422.81,
-      "volumen_p10_hm3": 18.265,
-      "volumen_p90_hm3": 36.531
+      "q_p10_m3s": 212.11,
+      "q_p90_m3s": 424.21,
+      "volumen_p10_hm3": 18.326,
+      "volumen_p90_hm3": 36.652
     }
   ]
 }
